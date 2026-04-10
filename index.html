@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Porto<span>folio.</span></h1>
+            <ul class="nav-links">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#proyek">Proyek</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="beranda" class="hero">
+            <div class="hero-content">
+                <h2>Halo, Saya Seorang <br><span class="highlight">Pengembang Web</span></h2>
+                <p>Saya membangun antarmuka website yang cepat, responsif, dan elegan menggunakan kekuatan dasar HTML, CSS, dan JavaScript.</p>
+                <a href="#proyek" class="btn">Lihat Karya Saya</a>
+            </div>
+        </section>
+        <section id="tentang" class="section">
+            <div class="container">
+                <h2 class="section-title">Tentang Saya</h2>
+                <p class="section-text">Saya adalah seorang pengembang frontend yang berfokus pada penulisan kode yang bersih dan menciptakan pengalaman pengguna yang mulus tanpa framework berlebihan.</p>
+            </div>
+        </section>
+        <section id="proyek" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Proyek Terbaru</h2>
+                <div class="project-grid">
+                    <div class="card">
+                        <h3>Landing Page Toko</h3>
+                        <p>Desain landing page responsif untuk toko sepatu online menggunakan HTML dan CSS Grid.</p>
+                        <a href="#" class="btn-small">Lihat Proyek</a>
+                    </div>
+                    <div class="card">
+                        <h3>Aplikasi Pencatat</h3>
+                        <p>Aplikasi to-do list interaktif yang menggunakan Vanilla JavaScript dan LocalStorage.</p>
+                        <a href="#" class="btn-small">Lihat Proyek</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="kontak" class="section">
+            <div class="container">
+                <h2 class="section-title">Hubungi Saya</h2>
+                <form id="contactForm" class="contact-form">
+                    <input type="text" id="name" placeholder="Nama Anda" required>
+                    <input type="email" id="email" placeholder="Email Anda" required>
+                    <textarea id="message" rows="5" placeholder="Pesan Anda" required></textarea>
+                    <button type="submit" class="btn">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Portofolio Saya. Dibuat dengan ❤️ tanpa framework.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
